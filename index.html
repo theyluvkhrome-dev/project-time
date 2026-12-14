@@ -1,0 +1,55 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Project Time v0.1.2</title><style>
+*{box-sizing:border-box}body{margin:0;font-family:"Segoe UI",Arial,sans-serif;background:#070a16;color:#eef1ff}
+header{padding:56px 6vw 28px;background:radial-gradient(circle at 20% 0,#1b2a6b 0,#070a16 60%)}
+.tag{display:inline-block;padding:5px 12px;border:1px solid #ffd23f;color:#ffd23f;border-radius:999px;font-size:12px;letter-spacing:2px;font-weight:700}
+h1{font-size:clamp(40px,7vw,80px);margin:14px 0 6px;font-weight:900;font-style:italic;text-transform:uppercase;background:linear-gradient(180deg,#fff,#9fb4ff);-webkit-background-clip:text;color:transparent}
+.sub{color:#c4cbe8;font-size:18px;margin:0}main{padding:0 6vw 60px}h2{font-size:24px;margin:40px 0 14px;color:#9fd8ff}
+.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:20px}
+.box{background:#10162e;border:1px solid #243063;border-radius:14px;padding:18px 22px}
+ul{margin:0;padding-left:4px;list-style:none;line-height:1.7}.box li{font-size:15px}.ok{color:#7dffb0;font-weight:800}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:18px}
+figure{margin:0;background:#10162e;border:1px solid #243063;border-radius:12px;overflow:hidden}figure img{width:100%;display:block;aspect-ratio:16/10;object-fit:cover;background:#000}
+figcaption{padding:10px 14px;font-size:14px;color:#c4cbe8}footer{padding:20px 6vw 40px;color:#7d86ad;font-size:13px}
+</style></head><body>
+<header><span class="tag">LIVE IN THE LAUNCHER</span><h1>Project Time v0.1.2</h1><p class="sub">New outfits, back bling, wraps, pickaxes, the Deep Freeze emote and smoother building. Open the launcher to update.</p></header>
+<main>
+<h2>What's new</h2><div class="box"><ul><li>★ New outfits: <b>Crimson Veil</b> and <b>Opal Dawn</b> (4 styles each)</li><li>★ Back bling: <b>Comet Pack</b>, <b>Frost Halo</b>, <b>Void Wings</b></li><li>★ Wraps: <b>Nebula Drift</b>, <b>Glacier</b>, <b>Neon Pulse</b></li><li>★ New pickaxes: <b>Starfrost Axe</b>, Frost Breaker, Spiked Axe (held in the right hand)</li><li>★ <b>Deep Freeze</b> emote on B</li><li>★ New azure tile edit grid, edit on release, Simple Edit (F2), scroll/RMB reset</li><li>★ Stairs-style ramps</li><li>★ Solid builds: no walking or jumping through walls and floors</li><li>★ Shift sprint, Ctrl crouch</li><li>★ Tabbed Settings and Locker (Outfit, Back Bling, Pickaxe, Wrap, Emote)</li><li>★ Controls panel hidden by default (H shows it)</li></ul></div>
+<h2>Test results</h2>
+<div class="cols"><div class="box"><p class="ok">Playtest part 1 — 14/14 passed</p><ul><li>✓ wall placed</li><li>✓ edit mode entered</li><li>✓ edit confirmed on release</li><li>✓ all 4 pieces placed</li><li>✓ hold LMB spams walls (box)</li><li>✓ ramp rush while moving</li><li>✓ harvesting yields materials</li><li>✓ weak-spot crit hits</li><li>✓ Shatter fires and hits</li><li>✓ Pulse fires and hits</li><li>✓ Vanguard fires and hits</li><li>✓ reload works</li><li>✓ damage numbers rendered</li><li>✓ locker style picker changes style</li></ul></div>
+<div class="box"><p class="ok">Playtest part 2 — 17/17 passed</p><ul><li>✓ floor drag-edit-release changes and exits edit</li><li>✓ stairs 2-tile drag turns the stairs</li><li>✓ scroll wheel resets the edit</li><li>✓ confirm-on-release OFF: edit key confirms</li><li>✓ Simple Edit makes a doorway</li><li>✓ sprint faster than run (8.18 vs 6.20)</li><li>✓ crouch lowers height and camera</li><li>✓ Deep Freeze emote plays on B, cancels on move</li><li>✓ sprint into a wall stops at it</li><li>✓ sprint-jump into a wall stops at it</li><li>✓ crouch-walk into a wall stops at it</li><li>✓ walking through a doorway edit works</li><li>✓ walk up stairs onto a floor and stand on it</li><li>✓ jump into a floor from below stops; fast fall lands</li><li>✓ locker: Crimson Veil + Nebula Drift + Comet Pack save</li><li>✓ settings persist after reload</li><li>✓ locker picks persist after reload</li></ul></div>
+<div class="box"><p class="ok">Smoke test — passed</p><ul><li>✓ game loads (menu shows v0.1.2)</li><li>✓ Box Fights starts with player and bot</li><li>✓ release zip checked: 5 files, clean names and contents</li></ul></div></div>
+<h2>Screenshots</h2><div class="grid"><figure><img loading="lazy" src="img/00.jpg" alt="Crimson Veil — all 4 styles"><figcaption>Crimson Veil — all 4 styles</figcaption></figure>
+<figure><img loading="lazy" src="img/01.jpg" alt="Crimson Veil — front"><figcaption>Crimson Veil — front</figcaption></figure>
+<figure><img loading="lazy" src="img/02.jpg" alt="Crimson Veil — back"><figcaption>Crimson Veil — back</figcaption></figure>
+<figure><img loading="lazy" src="img/03.jpg" alt="Opal Dawn — all 4 styles"><figcaption>Opal Dawn — all 4 styles</figcaption></figure>
+<figure><img loading="lazy" src="img/04.jpg" alt="Opal Dawn — front"><figcaption>Opal Dawn — front</figcaption></figure>
+<figure><img loading="lazy" src="img/05.jpg" alt="Opal Dawn — back"><figcaption>Opal Dawn — back</figcaption></figure>
+<figure><img loading="lazy" src="img/06.jpg" alt="Back bling: Comet Pack"><figcaption>Back bling: Comet Pack</figcaption></figure>
+<figure><img loading="lazy" src="img/07.jpg" alt="Back bling: Frost Halo"><figcaption>Back bling: Frost Halo</figcaption></figure>
+<figure><img loading="lazy" src="img/08.jpg" alt="Back bling: Void Wings"><figcaption>Back bling: Void Wings</figcaption></figure>
+<figure><img loading="lazy" src="img/09.jpg" alt="Back bling fit over capes and coat tails"><figcaption>Back bling fit over capes and coat tails</figcaption></figure>
+<figure><img loading="lazy" src="img/10.jpg" alt="Wrap: Nebula Drift"><figcaption>Wrap: Nebula Drift</figcaption></figure>
+<figure><img loading="lazy" src="img/11.jpg" alt="Wrap: Glacier"><figcaption>Wrap: Glacier</figcaption></figure>
+<figure><img loading="lazy" src="img/12.jpg" alt="Wrap: Neon Pulse"><figcaption>Wrap: Neon Pulse</figcaption></figure>
+<figure><img loading="lazy" src="img/13.jpg" alt="New azure edit grid (stairs)"><figcaption>New azure edit grid (stairs)</figcaption></figure>
+<figure><img loading="lazy" src="img/14.jpg" alt="Edit grid — 2 tiles selected"><figcaption>Edit grid — 2 tiles selected</figcaption></figure>
+<figure><img loading="lazy" src="img/15.jpg" alt="Edit grid — floor"><figcaption>Edit grid — floor</figcaption></figure>
+<figure><img loading="lazy" src="img/16.jpg" alt="Locker — Outfit tab"><figcaption>Locker — Outfit tab</figcaption></figure>
+<figure><img loading="lazy" src="img/17.jpg" alt="Locker — Back Bling tab"><figcaption>Locker — Back Bling tab</figcaption></figure>
+<figure><img loading="lazy" src="img/18.jpg" alt="Locker — Wrap tab"><figcaption>Locker — Wrap tab</figcaption></figure>
+<figure><img loading="lazy" src="img/19.jpg" alt="Pickaxes: Starfrost Axe, Frost Breaker, Spiked Axe"><figcaption>Pickaxes: Starfrost Axe, Frost Breaker, Spiked Axe</figcaption></figure>
+<figure><img loading="lazy" src="img/20.jpg" alt="Starfrost Axe held in the right hand"><figcaption>Starfrost Axe held in the right hand</figcaption></figure>
+<figure><img loading="lazy" src="img/21.jpg" alt="Starfrost Axe swing"><figcaption>Starfrost Axe swing</figcaption></figure>
+<figure><img loading="lazy" src="img/22.jpg" alt="Deep Freeze emote (B)"><figcaption>Deep Freeze emote (B)</figcaption></figure>
+<figure><img loading="lazy" src="img/23.jpg" alt="Deep Freeze — frost swirl"><figcaption>Deep Freeze — frost swirl</figcaption></figure>
+<figure><img loading="lazy" src="img/24.jpg" alt="Stairs-style ramps"><figcaption>Stairs-style ramps</figcaption></figure>
+<figure><img loading="lazy" src="img/25.jpg" alt="Stairs edit finished"><figcaption>Stairs edit finished</figcaption></figure>
+<figure><img loading="lazy" src="img/26.jpg" alt="Ctrl crouch"><figcaption>Ctrl crouch</figcaption></figure>
+<figure><img loading="lazy" src="img/27.jpg" alt="Clean HUD (controls panel hidden, H shows it)"><figcaption>Clean HUD (controls panel hidden, H shows it)</figcaption></figure>
+<figure><img loading="lazy" src="img/28.jpg" alt="Settings — Controls tab"><figcaption>Settings — Controls tab</figcaption></figure>
+<figure><img loading="lazy" src="img/29.jpg" alt="Settings — Movement tab"><figcaption>Settings — Movement tab</figcaption></figure>
+<figure><img loading="lazy" src="img/30.jpg" alt="Settings — Video tab"><figcaption>Settings — Video tab</figcaption></figure>
+<figure><img loading="lazy" src="img/31.jpg" alt="Locker — Pickaxe tab"><figcaption>Locker — Pickaxe tab</figcaption></figure>
+<figure><img loading="lazy" src="img/32.jpg" alt="Locker — Emote tab"><figcaption>Locker — Emote tab</figcaption></figure></div>
+</main><footer>Project Time v0.1.2 · private test build · original designs made for Project Time</footer></body></html>
